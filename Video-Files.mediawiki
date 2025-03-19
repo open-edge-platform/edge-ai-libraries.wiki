@@ -7,4 +7,11 @@ Smart Parking Video 3: https://github.com/user-attachments/assets/bb063df6-fb68-
 Smart Parking Video 4: https://github.com/user-attachments/assets/f6c7bc68-51e2-43ff-88e7-9d05bbf147c4
 
 
+Loitering Detection Video 1: https://github.com/user-attachments/assets/28e3f4ef-550b-449f-9ae9-38e292a4921f
+
+Loitering Detection Video 2: https://github.com/user-attachments/assets/2810efcb-59e5-49f2-b969-283a26ca93fb
+
+Loitering Detection Video 3: https://github.com/user-attachments/assets/587b96c5-a40e-4064-888e-ba9e39a20cb2
+
+Loitering Detection Video 4: https://github.com/user-attachments/assets/3f823643-c881-4824-afbe-23a7b0e96d1f
 
